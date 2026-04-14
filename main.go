@@ -11,7 +11,7 @@ type application struct {
 }
 
 func main() {
-	db, err := openDB("postgres://postgres:postgres@localhost:5432/restaurant?sslmode=disable")
+	db, err := openDB("postgres://foodorder:foodorder@localhost:5432/foodorder?sslmode=disable")
 	if err != nil {
 		log.Fatalf("Cannot open database: %v", err)
 	}
